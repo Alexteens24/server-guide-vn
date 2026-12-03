@@ -869,6 +869,11 @@
             "targetId": "-luoi-tim-hieu-plugin-sua-config"
           },
           {
+            "id": "-luoi-tim-hieu-lo-hong-bao-mat-kiem-thu-nguoi-choi",
+            "title": "Lười tìm hiểu lỗ hổng bảo mật, kiểm thử người chơi",
+            "targetId": "-luoi-tim-hieu-lo-hong-bao-mat-kiem-thu-nguoi-choi"
+          },
+          {
             "id": "-quan-ly-co-so-du-lieu-kieu-sinh-vien-kieu-gi-ban-cung-se-lap-lai-cho-ma-xem",
             "title": "Quản lý cơ sở dữ liệu kiểu sinh viên <-- Kiểu gì bạn cũng sẽ lặp lại cho mà xem",
             "targetId": "-quan-ly-co-so-du-lieu-kieu-sinh-vien-kieu-gi-ban-cung-se-lap-lai-cho-ma-xem"
