@@ -9,7 +9,6 @@ export const headingOverrides = {
   '-2-2-1-luu-tam-ve-host-nuoc-ngoai-host-viet-nam': '2.2.1. Lưu ý về host nước ngoài và host Việt Nam',
   '-2-2-2-choosing-a-host-lua-chon-noi-dat-may-chu': '2.2.2. Lựa chọn nơi đặt máy chủ',
   '-dedicated-server-ca-1-may-chu-vat-ly-rieng-danh-cho-ban': 'Dedicated server — Máy chủ vật lý riêng',
-  '-arclight-mohist': 'Arclight / Mohist',
   '-2-3-human-doi-tac-cong-tac-vien-nhan-su-suc-va-t': '2.3. Nhân sự — Đối tác và cộng tác viên',
   'integrations': '4. Tích hợp hệ thống nâng cao',
   '-3-0-tai-nguyen-tham-khao': '3.0. Tài nguyên tham khảo',
@@ -39,6 +38,7 @@ export const headingOverrides = {
 
 export function normalizeHeadingTitle(id, value) {
   return (headingOverrides[id] ?? value)
+    .replace('Arclight/Mohist', 'Arclight / Mohist')
     .replace(/[\u200B-\u200D\uFEFF]/g, '')
     .replace(/^[˚˖\sᵎ]+/u, '')
     .replace(/\s+-\s+/g, ' — ')
