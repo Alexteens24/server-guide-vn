@@ -28,7 +28,7 @@ try {
 }
 const existingAttachmentBySource = new Map(
   existingAttachments.items
-    .filter((item) => item.source)
+    .filter((item) => item.source && item.filename)
     .map((item) => [item.source, item]),
 );
 const existingAttachmentByName = new Map(
@@ -218,7 +218,7 @@ for (const id of topLevelChapterIds) {
 // có thể đổi thứ tự node; ghép theo chỉ số sẽ làm hình minh họa bị lệch vị trí.
 const mediaBySource = new Map(
   mediaManifest.items
-    .filter((item) => item.source && item.filename)
+    .filter((item) => item.source && (item.filename || item.status === 'unavailable'))
     .map((item) => [item.source, item]),
 );
 let mappedImages = 0;
