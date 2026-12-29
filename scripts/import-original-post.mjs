@@ -218,7 +218,7 @@ for (const id of topLevelChapterIds) {
 // có thể đổi thứ tự node; ghép theo chỉ số sẽ làm hình minh họa bị lệch vị trí.
 const mediaBySource = new Map(
   mediaManifest.items
-    .filter((item) => item.source && item.filename)
+    .filter((item) => item.source && (item.filename || item.status === 'unavailable'))
     .map((item) => [item.source, item]),
 );
 let mappedImages = 0;
@@ -229,6 +229,11 @@ root.find('img').each((index, element) => {
     ? new URL(rawSource, SOURCE_URL).href
     : '';
   const media = mediaBySource.get(sourceUrl);
+  if (media?.status === 'unavailable') {
+    image.replaceWith($('<span>').text(`[Ảnh không còn trên MineVN: ${media.alt}]`));
+    mappedImages += 1;
+    return;
+  }
   if (!media?.filename) {
     throw new Error(`Thiếu media local tại vị trí ${index + 1}: ${sourceUrl || '(không có URL)'}`);
   }
