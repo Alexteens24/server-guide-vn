@@ -8,6 +8,7 @@ const SOURCE_URL =
 const input = process.argv[2];
 const outputDirectory = path.resolve('public/media/source');
 const manifestPath = path.resolve('src/data/media.json');
+const missingAttachment = 'https://minevn.net/1796236558809-webp.a50630/?hash=23491c6b2a792264425cea45b0c57280';
 
 const contentTypeExtensions = new Map([
   ['image/avif', '.avif'],
@@ -94,7 +95,13 @@ async function download(item, index) {
     }
     }
   }
-  return { status: 'failed', error: String(lastError?.message ?? lastError) };
+  const error = String(lastError?.message ?? lastError);
+  console.warn(`\nKhông tải được ${item.source}: ${error}`);
+  // Chỉ dùng thông báo thay ảnh cho tệp đã mất; lần đồng bộ sau vẫn thử lại.
+  if (item.source === missingAttachment && error === 'HTTP 404') {
+    return { status: 'unavailable', error };
+  }
+  return { status: 'failed', error };
 }
 
 const html = await getHtml();

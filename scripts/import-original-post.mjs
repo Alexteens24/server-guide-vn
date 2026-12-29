@@ -28,7 +28,7 @@ try {
 }
 const existingAttachmentBySource = new Map(
   existingAttachments.items
-    .filter((item) => item.source && item.filename)
+    .filter((item) => item.source)
     .map((item) => [item.source, item]),
 );
 const existingAttachmentByName = new Map(
@@ -229,6 +229,11 @@ root.find('img').each((index, element) => {
     ? new URL(rawSource, SOURCE_URL).href
     : '';
   const media = mediaBySource.get(sourceUrl);
+  if (media?.status === 'unavailable') {
+    image.replaceWith($('<span>').text(`[Ảnh không còn trên MineVN: ${media.alt}]`));
+    mappedImages += 1;
+    return;
+  }
   if (!media?.filename) {
     throw new Error(`Thiếu media local tại vị trí ${index + 1}: ${sourceUrl || '(không có URL)'}`);
   }
