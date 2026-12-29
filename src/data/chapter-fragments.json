@@ -1,7 +1,7 @@
 {
   "source": "https://minevn.net/threads/lo-trinh-huong-dan-phat-trien-toi-uu-hieu-nang-may-chu-minecraft-danh-cho-nguoi-moi.52423/",
   "postId": 343982,
-  "generatedAt": "2026-12-01T09:55:52.641Z",
+  "generatedAt": "2026-12-29T13:27:30.213Z",
   "count": 21,
   "items": [
     {
@@ -55,10 +55,10 @@
       "start": "preparation",
       "end": "setup",
       "filename": "preparation.html",
-      "contentHash": "644d4bc016af1e7bd432ed22556b15891a667fb7f834f1b0118c16543c3e3855",
-      "textLength": 20416,
+      "contentHash": "c8e19f58902921e82f474e9f567e9ba7af983a873c62693d11c9b17b13285bed",
+      "textLength": 20616,
       "headings": 13,
-      "images": 61,
+      "images": 62,
       "tables": 8,
       "codeBlocks": 0,
       "firstHeadingId": "preparation",
@@ -70,7 +70,7 @@
         "-leaf",
         "-folia",
         "-luminol-lophine-canvas",
-        "-arclight-mohist",
+        "-arclight-mohist-hydraulic",
         "hosting",
         "-2-2-1-luu-tam-ve-host-nuoc-ngoai-host-viet-nam",
         "-2-2-2-choosing-a-host-lua-chon-noi-dat-may-chu",
@@ -114,9 +114,9 @@
           "title": "Luminol / Lophine / Canvas"
         },
         {
-          "id": "-arclight-mohist",
+          "id": "-arclight-mohist-hydraulic",
           "level": 4,
-          "title": "Arclight / Mohist"
+          "title": "Arclight / Mohist / Hydraulic"
         },
         {
           "id": "hosting",
@@ -150,7 +150,7 @@
       "start": "setup",
       "end": "-3-2-server-properties-thiet-dat-can-thiet",
       "filename": "setup-intro.html",
-      "contentHash": "cf574a38ea6530c17bf3110258706cdc70c046ddb97133a0aa944d8d6e97907a",
+      "contentHash": "93a22d68341f27f3d1cad78f49fd18930174dc52b910d4c4c909efdf879def44",
       "textLength": 13807,
       "headings": 6,
       "images": 31,
@@ -286,7 +286,7 @@
       "start": "-3-3-bukkit-yml-thiet-dat-can-thiet",
       "end": "-3-4-spigot-yml-thiet-dat-can-thiet",
       "filename": "bukkit-yml.html",
-      "contentHash": "500842e3577a05942199e26b0f8902046401122f503a2672686041de4a8863ef",
+      "contentHash": "eed093504ad0b988e2d3eead9f2b0ed06b1c91689d460ab2035b9fab4e667684",
       "textLength": 7030,
       "headings": 4,
       "images": 10,
@@ -327,7 +327,7 @@
       "start": "-3-4-spigot-yml-thiet-dat-can-thiet",
       "end": "-3-5-paper-configs-tep-thiet-dat-can-thiet",
       "filename": "spigot-yml.html",
-      "contentHash": "5a73648e31b7c09ae3ac53470cf5f9584c62d1b3643b92cb6a49bf2a00e3c944",
+      "contentHash": "7269a95a5a6578dccd934587ae6767880c9c0d9dfb88a6eb0891d35ab8a4d0a1",
       "textLength": 11640,
       "headings": 10,
       "images": 12,
@@ -404,7 +404,7 @@
       "start": "-3-5-paper-configs-tep-thiet-dat-can-thiet",
       "end": "-%CB%96-%E1%B5%8E%E1%B5%8E-3-5-2-paper-global-yml",
       "filename": "paper-world.html",
-      "contentHash": "89b1c683f9fa74ef5a3f1c3088c4a0dca10c6ebad3103f34f2fb25592c80621c",
+      "contentHash": "9fc6a8d1b658b7fc8f5122c255d37e4c73f3365a32972091b2607cfee86a949e",
       "textLength": 20088,
       "headings": 21,
       "images": 15,
@@ -547,7 +547,7 @@
       "start": "-%CB%96-%E1%B5%8E%E1%B5%8E-3-5-2-paper-global-yml",
       "end": "-3-6-purpur-yml-thiet-dat-can-thiet",
       "filename": "paper-global.html",
-      "contentHash": "31f6caf5d7dcc08e17ceee3c2aa10436f457cc70afc22965634990a6beccd08c",
+      "contentHash": "7e3b83be9f2818ede3da5284904b29f390009f37a48ee18a6d95c9e94906c1fa",
       "textLength": 8798,
       "headings": 5,
       "images": 5,
@@ -641,8 +641,8 @@
       "start": "-3-7-leaf-global-yml",
       "end": "-3-8-config-gale-world-defaults-yml-thiet-dat-can-thiet",
       "filename": "leaf-global.html",
-      "contentHash": "a625aa9a18e9e781110e4d69bfe6462d8e8d5b3d309d38e04d3dfe3844111743",
-      "textLength": 6540,
+      "contentHash": "54dc2a0ce0407a13cdd611cf1e456659726c9088f98493fe501af3be38919568",
+      "textLength": 6555,
       "headings": 9,
       "images": 5,
       "tables": 1,
@@ -788,11 +788,11 @@
       "start": "-4-1-plugins-sm",
       "end": "-4-2-datapack-goi-du-lieu",
       "filename": "plugins.html",
-      "contentHash": "28b3eaa2aae5f2c5686a313c8ad50bece8ffa533f18890d6492d8f24c38c3d58",
-      "textLength": 24240,
+      "contentHash": "98b48fa9d8e46017feddc1b2ae5c897f39a35b1461ebfd970d06b88bd35a0401",
+      "textLength": 24522,
       "headings": 55,
-      "images": 96,
-      "tables": 18,
+      "images": 101,
+      "tables": 19,
       "codeBlocks": 3,
       "firstHeadingId": "-4-1-plugins-sm",
       "anchors": [
@@ -800,7 +800,7 @@
         "-eternalcode",
         "-authme-rereloaded-fork-authmereloaded-peyajauth",
         "-vaultunlocked",
-        "-coinengine-excellenteconomy",
+        "-coinengine-excellenteconomy-openeco",
         "-luckperms",
         "-fawe",
         "-",
@@ -811,7 +811,7 @@
         "-antibackdoor-antibot-antivpn-antiddos-chan-co-ban-nhung-thanh-phan-co-y-pha-hoai-may-chu-ban-o-ben-ngoai",
         "-worlds",
         "-packetevents",
-        "-economyshopgui-premium-excellentshop",
+        "-economyshopgui-premium-excellentshop-nascraft",
         "-topper-timedtopper",
         "-fancyholograms-decentholograms",
         "-fancynpcs-znpcsplus",
@@ -834,13 +834,13 @@
         "-jobs-reborn-ecojobs-advancedjobs",
         "-sertraline-hydrochloride-mythiccrucible-executableitems-ratziel-ecoitems",
         "-auraskills-advancedskills-ecoskills",
-        "-custom-crops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight",
+        "-customcrops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight-stardewdelight",
         "-customfishing-infinitifishing-pyrofishingpro-litefish-evenmorefish",
         "-protpa-simpletpa-just-tpa-huskhomes",
         "-inventoryrollbackplus-axinventoryrestore",
         "-libertybans",
         "-skript-skbee",
-        "-nexo-craft-engine",
+        "-nexo-craft-engine-rp-engine",
         "-quests-betonquest-notquest-typewriter-mrcommunityquest-community-quests-battlepass",
         "-customnameplates-betterhud",
         "-explock",
@@ -877,9 +877,9 @@
           "title": "VaultUnlocked"
         },
         {
-          "id": "-coinengine-excellenteconomy",
+          "id": "-coinengine-excellenteconomy-openeco",
           "level": 4,
-          "title": "CoinEngine — ExcellentEconomy"
+          "title": "CoinEngine — ExcellentEconomy / OpenEco"
         },
         {
           "id": "-luckperms",
@@ -927,9 +927,9 @@
           "title": "PacketEvents"
         },
         {
-          "id": "-economyshopgui-premium-excellentshop",
+          "id": "-economyshopgui-premium-excellentshop-nascraft",
           "level": 4,
-          "title": "EconomyShopGUI Premium / ExcellentShop"
+          "title": "EconomyShopGUI Premium / ExcellentShop / NasCraft"
         },
         {
           "id": "-topper-timedtopper",
@@ -1032,9 +1032,9 @@
           "title": "AuraSkills / AdvancedSkills / EcoSkills"
         },
         {
-          "id": "-custom-crops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight",
+          "id": "-customcrops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight-stardewdelight",
           "level": 4,
-          "title": "Custom-Crops / InfiniteCrops / Heirloom / LiteFarm / KaleidoscopeCookery / PapersDelight / EmakiCooking / NovaFarmersDelight"
+          "title": "CustomCrops / InfiniteCrops / Heirloom / LiteFarm / KaleidoscopeCookery / PapersDelight / EmakiCooking / NovaFarmersDelight / StardewDelight"
         },
         {
           "id": "-customfishing-infinitifishing-pyrofishingpro-litefish-evenmorefish",
@@ -1062,9 +1062,9 @@
           "title": "Skript / SkBee"
         },
         {
-          "id": "-nexo-craft-engine",
+          "id": "-nexo-craft-engine-rp-engine",
           "level": 4,
-          "title": "Nexo / Craft-Engine"
+          "title": "Nexo / Craft-Engine / RP Engine"
         },
         {
           "id": "-quests-betonquest-notquest-typewriter-mrcommunityquest-community-quests-battlepass",
@@ -1161,7 +1161,7 @@
       "start": "-4-3-phan-tich-nhung-pha-tu-huy-kinh-dien-cua-quan-tri-vien-may-chu",
       "end": "-4-4-website-huu-ich",
       "filename": "admin-mistakes.html",
-      "contentHash": "fdb16a2e8bc0c2c5b931a62722b1d2543a1819f85fe58accc49de40c290d78b8",
+      "contentHash": "a929d7304bde382049b9ab246c55c04b362378463f1c88017eb315bea952a3e4",
       "textLength": 4406,
       "headings": 8,
       "images": 20,
@@ -1226,10 +1226,10 @@
       "start": "-4-4-website-huu-ich",
       "end": "free-options",
       "filename": "useful-websites.html",
-      "contentHash": "751f2b8808b9024513e15d6694649f254ceeaa8b76d042deda6380077ea2cba4",
-      "textLength": 3553,
+      "contentHash": "27a81b672d45e3d34757da2cc7c6465a3c9ade250266b1a2f5e497250b4e27dc",
+      "textLength": 3781,
       "headings": 2,
-      "images": 13,
+      "images": 14,
       "tables": 1,
       "codeBlocks": 0,
       "firstHeadingId": "-4-4-website-huu-ich",
@@ -1255,8 +1255,8 @@
       "start": "free-options",
       "end": "operations",
       "filename": "free-options.html",
-      "contentHash": "1d60382e94b427fd948ef2a41ac492fc8554b57cfc976ec120f161e90bb178a7",
-      "textLength": 3417,
+      "contentHash": "b3bdb7bdaccc6713ae3692a27d49dc7b435b9a4a40ea9d1af77c2def9c52d2fe",
+      "textLength": 3440,
       "headings": 1,
       "images": 22,
       "tables": 3,
@@ -1278,8 +1278,8 @@
       "start": "operations",
       "end": "next",
       "filename": "operations.html",
-      "contentHash": "440b469883f9f6a36f1061921cfaefb773bd384e1c0c88665e99d3857eef1656",
-      "textLength": 10108,
+      "contentHash": "b459de2d7be1abbf4a2e4d0d155513a09a38d7b340461acf67eae11975ff6a93",
+      "textLength": 10097,
       "headings": 1,
       "images": 7,
       "tables": 1,
@@ -1301,7 +1301,7 @@
       "start": "next",
       "end": "references",
       "filename": "next.html",
-      "contentHash": "ce579a70780fb039f1e32cac5bb7fb212904e48c9ecedc26e2283e0e36a81fe6",
+      "contentHash": "ab575720469af43d421995c2a17c751d632d41552debd946d5c45975d14a4ec5",
       "textLength": 3048,
       "headings": 1,
       "images": 11,
@@ -1325,8 +1325,8 @@
       "end": null,
       "includeAttachments": true,
       "filename": "references.html",
-      "contentHash": "1189a78acbf756ffd0a53a87f754433edaa28d1cba9acae717e2640ea3ade744",
-      "textLength": 1036,
+      "contentHash": "748c6eb9c3f71eea47ef0ba17e6f933af9aa593eba01a398b5c8c3e198197adb",
+      "textLength": 1045,
       "headings": 2,
       "images": 0,
       "tables": 0,

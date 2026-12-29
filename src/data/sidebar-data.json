@@ -86,9 +86,9 @@
             "targetId": "-luminol-lophine-canvas"
           },
           {
-            "id": "-arclight-mohist",
-            "title": "Arclight / Mohist",
-            "targetId": "-arclight-mohist"
+            "id": "-arclight-mohist-hydraulic",
+            "title": "Arclight / Mohist / Hydraulic",
+            "targetId": "-arclight-mohist-hydraulic"
           }
         ]
       },
@@ -594,9 +594,9 @@
             "targetId": "-vaultunlocked"
           },
           {
-            "id": "-coinengine-excellenteconomy",
-            "title": "CoinEngine — ExcellentEconomy",
-            "targetId": "-coinengine-excellenteconomy"
+            "id": "-coinengine-excellenteconomy-openeco",
+            "title": "CoinEngine — ExcellentEconomy / OpenEco",
+            "targetId": "-coinengine-excellenteconomy-openeco"
           },
           {
             "id": "-luckperms",
@@ -644,9 +644,9 @@
             "targetId": "-packetevents"
           },
           {
-            "id": "-economyshopgui-premium-excellentshop",
-            "title": "EconomyShopGUI Premium / ExcellentShop",
-            "targetId": "-economyshopgui-premium-excellentshop"
+            "id": "-economyshopgui-premium-excellentshop-nascraft",
+            "title": "EconomyShopGUI Premium / ExcellentShop / NasCraft",
+            "targetId": "-economyshopgui-premium-excellentshop-nascraft"
           },
           {
             "id": "-topper-timedtopper",
@@ -744,9 +744,9 @@
             "targetId": "-auraskills-advancedskills-ecoskills"
           },
           {
-            "id": "-custom-crops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight",
-            "title": "Custom-Crops / InfiniteCrops / Heirloom / LiteFarm / KaleidoscopeCookery / PapersDelight / EmakiCooking / NovaFarmersDelight",
-            "targetId": "-custom-crops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight"
+            "id": "-customcrops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight-stardewdelight",
+            "title": "CustomCrops / InfiniteCrops / Heirloom / LiteFarm / KaleidoscopeCookery / PapersDelight / EmakiCooking / NovaFarmersDelight / StardewDelight",
+            "targetId": "-customcrops-infinitecrops-heirloom-litefarm-kaleidoscopecookery-papersdelight-emakicooking-novafarmersdelight-stardewdelight"
           },
           {
             "id": "-customfishing-infinitifishing-pyrofishingpro-litefish-evenmorefish",
@@ -774,9 +774,9 @@
             "targetId": "-skript-skbee"
           },
           {
-            "id": "-nexo-craft-engine",
-            "title": "Nexo / Craft-Engine",
-            "targetId": "-nexo-craft-engine"
+            "id": "-nexo-craft-engine-rp-engine",
+            "title": "Nexo / Craft-Engine / RP Engine",
+            "targetId": "-nexo-craft-engine-rp-engine"
           },
           {
             "id": "-quests-betonquest-notquest-typewriter-mrcommunityquest-community-quests-battlepass",
